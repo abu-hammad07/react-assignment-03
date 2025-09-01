@@ -19,21 +19,21 @@ const Navbar: React.FC = () => {
   return (
     <nav className="w-full bg-white shadow-md sticky top-0 z-50">
       <div className="container mx-auto flex justify-between items-center py-4 px-6">
-        <Link to="/" className="text-2xl font-bold text-green-600">MultiCrude</Link>
+        <Link to="/" className="text-2xl font-bold text-red-600">Abu Hammad</Link>
 
         <div className="hidden md:flex space-x-6 items-center">
           {isLoggedIn && (
             <>
-              <Link to="/" className="text-gray-700 hover:text-green-600 transition-colors">Home</Link>
-              <Button onClick={handleLogout} className="bg-green-600 hover:bg-green-700 text-white">
+              <Link to="/" className="text-gray-700 hover:text-red-600 transition-colors">Home</Link>
+              <Button onClick={handleLogout} className="bg-red-600 hover:bg-red-700 text-white">
                 Logout
               </Button>
             </>
           )}
           {!isLoggedIn && (
             <>
-              <Link to="/login" className="text-gray-700 hover:text-green-600 transition-colors">Login</Link>
-              <Link to="/signup" className="text-gray-700 hover:text-green-600 transition-colors">Sign Up</Link>
+              <Link to="/login" className="text-gray-700 hover:text-red-600 transition-colors">Login</Link>
+              <Link to="/signup" className="text-gray-700 hover:text-red-600 transition-colors">Sign Up</Link>
             </>
           )}
         </div>

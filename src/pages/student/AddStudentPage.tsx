@@ -91,7 +91,7 @@ const AddStudentPage: React.FC = () => {
                 </button>
                 <button
                     onClick={handleSave}
-                    className="flex-1 bg-green-500 text-white py-2 rounded-lg hover:bg-green-600 transition"
+                    className="flex-1 bg-red-500 text-white py-2 rounded-lg hover:bg-red-600 transition"
                 >
                     Add Student
                 </button>

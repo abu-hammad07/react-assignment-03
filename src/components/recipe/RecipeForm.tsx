@@ -94,7 +94,7 @@ const RecipeForm: React.FC<RecipeFormProps> = ({ onSave, editingRecipe }) => {
 
       <button
         type="submit"
-        className="w-full bg-green-500 text-white py-2 rounded-lg"
+        className="w-full bg-red-500 text-white py-2 rounded-lg"
       >
         {editingRecipe ? "Update Recipe" : "Add Recipe"}
       </button>
